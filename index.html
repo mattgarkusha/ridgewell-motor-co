@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101916">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Ridgewell Motor Co. | Curated enthusiast cars, sourcing, consignment and specialist workshop. Greenville, South Carolina.">
+  <title>Ridgewell Motor Co. | Cars worth driving.</title>
+  <meta property="og:title" content="Ridgewell Motor Co.">
+  <meta property="og:description" content="Curated enthusiast cars and specialist automotive care in Greenville, South Carolina.">
+  <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
+  <link rel="preload" href="assets/hero.webp" as="image">
+  <link rel="preload" href="assets/cormorant.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="site.js"></script>
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="header">
+    <a class="brand" href="#top" aria-label="Ridgewell Motor Co. home">
+      <span class="monogram" aria-hidden="true">R</span>
+      <span class="wordmark"><span>RIDGEWELL</span><small>MOTOR CO.</small></span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="#sales">Collection</a>
+      <a href="#workshop">Workshop</a>
+      <a href="#sell">Sell &amp; consign</a>
+    </nav>
+    <button type="button" class="button button-outline" data-inquire>Inquire</button>
+  </header>
+  <main id="main">
+    <section id="top" class="hero" aria-labelledby="hero-title">
+      <img class="hero-image" src="assets/hero.webp" alt="Conceptual Ridgewell showroom with dark green sports car, walnut wall and indoor olive tree" fetchpriority="high" width="1672" height="941">
+      <div class="hero-content">
+        <p class="eyebrow">Greenville, South Carolina</p>
+        <h1 id="hero-title">Cars worth<br><em>driving.</em></h1>
+        <p class="hero-copy">Curated enthusiast cars.<br>Specialist automotive care.</p>
+        <a class="button button-gold" href="#offerings">Explore Ridgewell</a>
+      </div>
+      <span class="image-note">Showroom concept</span>
+    </section>
+    <section id="offerings" class="offerings wrap" aria-label="What we do">
+      <article id="sales">
+        <button type="button" class="image-link" data-inquire="Vehicle sales or sourcing" aria-label="Inquire about a vehicle">
+          <img src="assets/collection.webp" alt="Illustrative selection of classic European performance cars" width="1536" height="1024" loading="lazy">
+        </button>
+        <h2>Collection</h2>
+        <p>Exceptional Porsche, BMW and specialty cars, hand-selected and prepared in-house.</p>
+        <button type="button" class="text-link" data-inquire="Vehicle sales or sourcing">Buy or source <span aria-hidden="true">↗</span></button>
+      </article>
+      <article id="workshop">
+        <button type="button" class="image-link" data-inquire="Workshop services" aria-label="Inquire about workshop services">
+          <img src="assets/workshop.webp" alt="Concept of a specialist workshop with a sports car on a lift" width="1536" height="1024" loading="lazy">
+        </button>
+        <h2>Workshop</h2>
+        <p>Porsche technician-led care, selective maintenance and performance upgrades.</p>
+        <button type="button" class="text-link" data-inquire="Workshop services">Discuss a project <span aria-hidden="true">↗</span></button>
+      </article>
+      <article id="sell">
+        <button type="button" class="image-link" data-inquire="Sell or consign" aria-label="Inquire about selling or consigning a car">
+          <img src="assets/interior.webp" alt="Tobacco leather interior of a classic sports car" width="1024" height="1280" loading="lazy">
+        </button>
+        <h2>Sell &amp; consign</h2>
+        <p>Thoughtful representation for the car you are ready to pass on.</p>
+        <button type="button" class="text-link" data-inquire="Sell or consign">Tell us about your car <span aria-hidden="true">↗</span></button>
+      </article>
+    </section>
+    <section class="launch">
+      <div class="wrap launch-inner">
+        <div>
+          <h2>Let's talk cars.</h2>
+          <p>Coming to Greenville, South Carolina.</p>
+        </div>
+        <button type="button" class="button button-gold" data-inquire>Make an inquiry</button>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap footer">
+    <span>© 2026 Ridgewell Motor Co.</span>
+    <span>Pre-launch concept. Imagery is illustrative.</span>
+  </footer>
+  <dialog id="inquiry-dialog" aria-labelledby="inquiry-title">
+    <button class="close" type="button" data-close aria-label="Close inquiry">×</button>
+    <div id="form-view">
+      <h2 id="inquiry-title">Inquire.</h2>
+      <p class="small-note">Launch preview. Nothing will be sent or stored.</p>
+      <form id="inquiry-form">
+        <label for="topic">I'm interested in</label>
+        <select name="topic" id="topic" required>
+          <option value="">Select an interest</option>
+          <option>Vehicle sales or sourcing</option>
+          <option>Workshop services</option>
+          <option>Sell or consign</option>
+          <option>General inquiry</option>
+        </select>
+        <div class="fields">
+          <div><label for="name">Name</label><input id="name" name="name" autocomplete="name" required maxlength="100"></div>
+          <div><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required maxlength="200"></div>
+        </div>
+        <label for="message">Tell us more</label>
+        <textarea id="message" name="message" rows="3" required maxlength="3000"></textarea>
+        <button class="button button-gold wide" type="submit">Prepare inquiry</button>
+      </form>
+    </div>
+    <div id="draft-view" hidden>
+      <h2>Your draft.</h2>
+      <p class="small-note">Nothing was sent. Copy the draft for your records.</p>
+      <textarea id="draft-text" aria-label="Inquiry draft" rows="7" readonly></textarea>
+      <div class="draft-actions">
+        <button class="button button-gold" type="button" id="copy">Copy draft</button>
+        <button class="button button-outline" type="button" id="edit">Edit</button>
+      </div>
+      <p role="status" id="status" class="small-note"></p>
+    </div>
+  </dialog>
+</body>
+</html>
