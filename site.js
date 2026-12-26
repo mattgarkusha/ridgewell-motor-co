@@ -6,13 +6,18 @@
   const draftView = document.querySelector('#draft-view');
   const draft = document.querySelector('#draft-text');
   const status = document.querySelector('#status');
+  const inquiryVehicle = document.querySelector('#inquiry-vehicle');
+  let selectedVehicle = '';
   let trigger = null;
+  document.querySelectorAll('.mobile-menu a').forEach(link => link.addEventListener('click', () => { link.closest('details').open = false; }));
   const showForm = () => { formView.hidden = false; draftView.hidden = true; status.textContent = ''; dialog.setAttribute('aria-labelledby', 'inquiry-title'); };
   document.querySelectorAll('[data-inquire]').forEach(button => {
     button.addEventListener('click', () => {
       trigger = button;
       showForm();
       topic.value = button.dataset.inquire || '';
+      selectedVehicle = button.dataset.vehicle || '';
+      if (inquiryVehicle) { inquiryVehicle.hidden = !selectedVehicle; inquiryVehicle.textContent = selectedVehicle ? 'Vehicle: ' + selectedVehicle : ''; }
       dialog.showModal();
       topic.focus();
     });
@@ -24,7 +29,7 @@
     e.preventDefault();
     if (!form.reportValidity()) return;
     const data = new FormData(form);
-    draft.value = 'RIDGEWELL MOTOR CO. | INQUIRY DRAFT\n\nName: ' + data.get('name').trim() + '\nEmail: ' + data.get('email').trim() + '\nInterest: ' + data.get('topic') + '\n\n' + data.get('message').trim();
+    draft.value = 'RIDGEWELL MOTOR CO. | INQUIRY DRAFT\n\nName: ' + data.get('name').trim() + '\nEmail: ' + data.get('email').trim() + '\nInterest: ' + data.get('topic') + (selectedVehicle ? '\nVehicle: ' + selectedVehicle : '') + '\n\n' + data.get('message').trim();
     formView.hidden = true;
     draftView.hidden = false;
     draftView.querySelector('h2').id = 'draft-title';

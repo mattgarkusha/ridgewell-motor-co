@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en"><head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101916"><meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="An independent automotive house taking shape in Greenville, South Carolina."><title>About | Ridgewell Motor Co.</title>
+  <link rel="icon" type="image/svg+xml" href="/assets/mark.svg"><link rel="stylesheet" href="/style.css"><script defer src="/site.js"></script>
+</head><body><a href="#main" class="skip">Skip to content</a>
+  <header class="header">
+    <a class="brand" href="/" aria-label="Ridgewell Motor Co. home">
+      <span class="monogram" aria-hidden="true">R</span><span class="wordmark"><span>RIDGEWELL</span><small>MOTOR CO.</small></span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="/collection/" >Collection</a><a href="/#workshop">Workshop</a><a href="/#sell">Sell &amp; consign</a><a href="/about/" aria-current="page">About</a>
+    </nav>
+    <div class="header-actions">
+      <details class="mobile-menu"><summary aria-label="Open navigation">Menu <span aria-hidden="true">+</span></summary><nav aria-label="Mobile navigation"><a href="/collection/">Collection</a><a href="/#workshop">Workshop</a><a href="/#sell">Sell &amp; consign</a><a href="/about/">About</a><a href="/philosophy/">Design philosophy</a></nav></details>
+      <button type="button" class="button button-outline" data-inquire>Inquire</button>
+    </div>
+  </header><main id="main" class="subpage">
+  <section class="wrap page-intro about-intro">
+    <div><p class="eyebrow">About Ridgewell</p><h1>Built for people<br>who love <em>cars.</em></h1><p class="page-lede">Ridgewell is an independent automotive business in development in Greenville, South Carolina. We're creating a place to buy, sell and care for exceptional enthusiast cars.</p></div>
+    <figure class="page-image"><img src="/assets/hero.webp" alt="Ridgewell showroom concept with warm wood, greenery and a dark sports car"><figcaption>Showroom concept</figcaption></figure>
+  </section>
+  <section class="wrap about-team">
+    <div class="section-copy"><h2>Our team</h2><p>Two founding partners and an experienced Porsche technician bring complementary business and mechanical expertise to Ridgewell.</p></div>
+    <div class="team-grid">
+      <article><h3>Founding partners</h3><p>Oversee business strategy, vehicle acquisition, sales and the customer experience.</p></article>
+      <article><h3>Technical partner</h3><p>Brings professional Porsche technician experience to in-house vehicle preparation, diagnostics, maintenance and selective upgrades.</p></article>
+    </div>
+  </section>
+  <section class="wrap about-location">
+    <div><h2>Rooted in the Upstate.</h2><p>Greenville, South Carolina will be Ridgewell's home. Our facility is still in development, and we'll share an address and viewing arrangements closer to opening.</p></div>
+    <a href="/philosophy/" class="button button-outline">Our design philosophy</a>
+  </section>
+  <section class="launch"><div class="wrap launch-inner"><div><h2>Get to know Ridgewell.</h2><p>Tell us what you drive, what you’re looking for, or what you’re working on.</p></div><button class="button button-gold" type="button" data-inquire="General inquiry">Make an inquiry</button></div></section>
+  </main><footer class="wrap footer"><span>© 2026 Ridgewell Motor Co.</span><nav aria-label="Company"><a href="/about/">About</a><a href="/philosophy/">Design philosophy</a></nav><span>Pre-launch concept. Imagery is illustrative.</span></footer>  <dialog id="inquiry-dialog" aria-labelledby="inquiry-title">
+    <button class="close" type="button" data-close aria-label="Close inquiry">×</button>
+    <div id="form-view">
+      <h2 id="inquiry-title">Inquire.</h2>
+      <p class="small-note">Launch preview. Nothing will be sent or stored.</p>
+      <p class="inquiry-vehicle" id="inquiry-vehicle" hidden></p>
+      <form id="inquiry-form">
+        <label for="topic">I'm interested in</label>
+        <select name="topic" id="topic" required>
+          <option value="">Select an interest</option>
+          <option>Vehicle sales or sourcing</option>
+          <option>Workshop services</option>
+          <option>Sell or consign</option>
+          <option>General inquiry</option>
+        </select>
+        <div class="fields">
+          <div><label for="name">Name</label><input id="name" name="name" autocomplete="name" required maxlength="100"></div>
+          <div><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required maxlength="200"></div>
+        </div>
+        <label for="message">Tell us more</label>
+        <textarea id="message" name="message" rows="3" required maxlength="3000"></textarea>
+        <button class="button button-gold wide" type="submit">Prepare inquiry</button>
+      </form>
+    </div>
+    <div id="draft-view" hidden>
+      <h2>Your draft.</h2>
+      <p class="small-note">Nothing was sent. Copy the draft for your records.</p>
+      <textarea id="draft-text" aria-label="Inquiry draft" rows="7" readonly></textarea>
+      <div class="draft-actions">
+        <button class="button button-gold" type="button" id="copy">Copy draft</button>
+        <button class="button button-outline" type="button" id="edit">Edit</button>
+      </div>
+      <p role="status" id="status" class="small-note"></p>
+    </div>
+  </dialog>
+</body></html>

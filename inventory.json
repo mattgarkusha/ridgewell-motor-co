@@ -1,0 +1,38 @@
+{
+  "vehicles": [
+    {
+      "slug": "porsche-911-993",
+      "status": "preview",
+      "make": "Porsche",
+      "model": "911",
+      "variant": "993 generation",
+      "title": "Porsche 911 (993)",
+      "image": "/assets/porsche-993.webp",
+      "alt": "Illustrative silver Porsche 911 (993) in a green and walnut showroom",
+      "shortDescription": "The last air-cooled generation of the 911.",
+      "description": "A defining era of the 911, with a compact footprint, distinctive proportions and an enduring connection to Porsche's air-cooled heritage.",
+      "focus": [
+        "Documented service history and ownership",
+        "Mechanical condition, originality and thoughtful modifications",
+        "A specification that suits the way you intend to drive"
+      ]
+    },
+    {
+      "slug": "bmw-m3-e30",
+      "status": "preview",
+      "make": "BMW",
+      "model": "M3",
+      "variant": "E30 generation",
+      "title": "BMW M3 (E30)",
+      "image": "/assets/bmw-e30.webp",
+      "alt": "Illustrative charcoal BMW E30 M3 in a warm industrial showroom",
+      "shortDescription": "A classic driver's car with motorsport roots.",
+      "description": "An analogue performance icon. The E30 M3 appeals to enthusiasts who appreciate balanced handling, character and a more direct driving experience.",
+      "focus": [
+        "Body condition and corrosion history",
+        "Mechanical health and quality of prior work",
+        "Documented history, authenticity and specification"
+      ]
+    }
+  ]
+}
